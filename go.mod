@@ -2,7 +2,7 @@ module github.com/ashrafAli23/nestgo-validator
 
 go 1.25.14
 
-require github.com/go-playground/validator/v10 v10.30.3
+require github.com/go-playground/validator/v10 v10.30.4
 
 require (
 	github.com/gabriel-vasile/mimetype v1.4.15 // indirect
